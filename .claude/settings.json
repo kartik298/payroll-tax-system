@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(mkdir -p backend)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(wait)",
+      "Bash(node -e \"const pkg = require\\('./node_modules/react-dom/package.json'\\); console.log\\(pkg.version, JSON.stringify\\(pkg.exports?.['./client'], null, 2\\)\\)\")",
+      "Bash(brew services *)",
+      "Bash(mongod --version)",
+      "Bash(brew --version)",
+      "Bash(brew tap *)",
+      "Bash(brew install *)",
+      "Bash(brew trust *)",
+      "Bash(mongosh --eval \"db.runCommand\\({ ping: 1 }\\)\" --quiet)"
+    ]
+  }
+}
